@@ -1,0 +1,68 @@
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Happy Birthday, Ovia ❤️">
+  <title>Happy Birthday, Ovia ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+  <!-- Full-screen video background -->
+  <video
+    class="bg-video"
+    autoplay
+    loop
+    muted
+    playsinline
+    poster="1.png"
+    aria-hidden="true"
+  >
+    <source src="bg.mp4" type="video/mp4">
+  </video>
+
+  <!-- Dark overlay for text readability -->
+  <div class="bg-overlay" aria-hidden="true"></div>
+
+  <!-- Floating hearts decoration -->
+  <div class="hearts-container" aria-hidden="true"></div>
+
+  <!-- Main content -->
+  <main class="main-content">
+    <!-- Hero section -->
+    <header class="hero">
+      <h1 class="hero-title">Happy Birthday, Ovia ❤️</h1>
+      <p class="hero-message">
+        Wishing you a day filled with love, laughter, and all the happiness you deserve.
+        You make every day brighter just by being you.
+      </p>
+    </header>
+
+    <!-- Photo gallery -->
+    <section class="gallery" aria-label="Birthday memories">
+      <figure class="gallery-item" data-index="0">
+        <img src="1.png" alt="Photo 1" loading="lazy" width="1200" height="1200">
+        <figcaption class="gallery-caption">Moment One</figcaption>
+      </figure>
+      <figure class="gallery-item" data-index="1">
+        <img src="2.png" alt="Photo 2" loading="lazy" width="1200" height="1200">
+        <figcaption class="gallery-caption">Moment Two</figcaption>
+      </figure>
+    </section>
+
+    <!-- Lightbox for gallery images -->
+    <div class="lightbox" role="dialog" aria-modal="true" aria-label="Photo view" hidden>
+      <button class="lightbox-close" aria-label="Close photo view">×</button>
+      <button class="lightbox-prev" aria-label="Previous photo">‹</button>
+      <img class="lightbox-image" src="" alt="">
+      <button class="lightbox-next" aria-label="Next photo">›</button>
+      <p class="lightbox-caption"></p>
+    </div>
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
